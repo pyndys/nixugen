@@ -164,4 +164,8 @@ in
   };
   pi-agent = single "noctalia" "${nc}/pi-agent/pi-theme.json";
   glow = single "noctalia" "${nc}/glow/glow.json";
+  zathura = withDefault "matugen" {
+    matugen = "${mt}/zathura-colors";
+    noctalia = "${nc}/zathura/zathurarc";
+  };
 }
