@@ -168,4 +168,8 @@ in
     matugen = "${mt}/zathura-colors";
     noctalia = "${nc}/zathura/zathurarc";
   };
+  heroic = withDefault "matugen" {
+    matugen = "${mt}/heroic.css";
+    noctalia = "${nc}/heroiclauncher/heroic.css";
+  };
 }
