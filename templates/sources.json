@@ -20,8 +20,8 @@
   "noctalia": {
     "owner": "noctalia-dev",
     "repo": "noctalia",
-    "rev": "7c6dd914df4eaa63e8af6376a895f7bcc1b0af4d",
-    "hash": "sha256-ekFjB2yrt2Q1wjP32x/kHkAbGahqMbuk/hKvZA19wLU=",
+    "rev": "1e839fb8884973ca91afc80d9cb0f27478c8b87a",
+    "hash": "sha256-FLRRkABB3Y9BGoj+Elu+o6GQfPN/zJ9QXsnIJZMwoxo=",
     "sparseCheckout": [
       "assets/templates"
     ]
