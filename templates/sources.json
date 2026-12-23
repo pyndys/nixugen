@@ -11,8 +11,8 @@
   "dux": {
     "owner": "duxlabs-dev",
     "repo": "dux-shell",
-    "rev": "9b8399966ab3a56125fc1da1e0175c5fb624e738",
-    "hash": "sha256-9yPs11uuX2Q6aZAmOU6hwbk8mnOgiDw8aNxbkJePcT0=",
+    "rev": "db6995cd3039c08e53238d3a5cd6e1549c7f44b0",
+    "hash": "sha256-WhQgsniiWh9J3frT68/y1xf+e0dOCt5F8jM3mtsuqqY=",
     "sparseCheckout": [
       "quickshell/matugen/templates"
     ]
