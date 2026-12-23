@@ -172,4 +172,5 @@ in
     matugen = "${mt}/heroic.css";
     noctalia = "${nc}/heroiclauncher/heroic.css";
   };
+  metrolist = ./metrolist.properties;
 }
