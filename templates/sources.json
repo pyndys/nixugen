@@ -11,8 +11,8 @@
   "dux": {
     "owner": "duxlabs-dev",
     "repo": "dux-shell",
-    "rev": "3128c47209e5796c2c5114113a9cf325605a6254",
-    "hash": "sha256-JJakVjwJYpA2YwanKuipDmLrbpx9o52pKeZKbP0nqM0=",
+    "rev": "b1417deaa3d303080c80a9be1f39454df5d152ba",
+    "hash": "sha256-B7bSkfaHNg1hB0DVMYXu5LJ5BzAuIkPeWjlvVzt/Bbc=",
     "sparseCheckout": [
       "quickshell/matugen/templates"
     ]
@@ -29,7 +29,7 @@
   "noctalia-community": {
     "owner": "noctalia-dev",
     "repo": "community-templates",
-    "rev": "81ede083b06ba00c498aa26285529d1360dc0d19",
-    "hash": "sha256-83iLHIrNsVmz53GIpjGzkGrZ+NeEf1BHEg9km0n8XSo="
+    "rev": "3879edae251ea8da6b39a1c7323f9c58722f624c",
+    "hash": "sha256-L6zeFurn1vO8YBYUWWWZ3ktWuMK+fR3El9tEg/5IoJk="
   }
 }
