@@ -173,4 +173,5 @@ in
     noctalia = "${nc}/heroiclauncher/heroic.css";
   };
   metrolist = ./metrolist.properties;
+  luciole = single "noctalia" "${noct}/luciole/colors.toml";
 }
